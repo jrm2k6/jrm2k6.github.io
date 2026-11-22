@@ -2,6 +2,69 @@
   {
     "repo": "libero90",
     "source": "jrm2k6/libero90",
+    "tag": "v1.0.0",
+    "sha": "3e0913895916f5d88d08af68dc8ffecc482a6f21",
+    "date": "2026-11-22T00:02:27Z",
+    "message": "chore: bump version to 1.0.0 for the public launch (#13)",
+    "url": null
+  },
+  {
+    "repo": "libero90",
+    "source": "jrm2k6/libero90",
+    "tag": "v0.2.35",
+    "sha": "5799cc8e0be399edc5f1d2fd1ae4191cc0bcbe49",
+    "date": "2026-11-21T23:51:08Z",
+    "message": "fix: show the full games sidebar in the reel-overlay screenshot",
+    "url": null
+  },
+  {
+    "repo": "libero90",
+    "source": "jrm2k6/libero90",
+    "tag": "v0.2.34",
+    "sha": "1ed91b11fdec73bb505ae01ba74fc7de0c16db98",
+    "date": "2026-11-21T23:45:12Z",
+    "message": "feat: add floating-panel and settings-popover store screenshots",
+    "url": null
+  },
+  {
+    "repo": "libero90",
+    "source": "jrm2k6/libero90",
+    "tag": "v0.2.33",
+    "sha": "c70c84cbe0f9113f7e7b814f0c09037d083146f1",
+    "date": "2026-11-21T20:49:41Z",
+    "message": "fix: capture store-listing screenshots at native resolution",
+    "url": null
+  },
+  {
+    "repo": "libero90",
+    "source": "jrm2k6/libero90",
+    "tag": "v0.2.32",
+    "sha": "e46d1d4f31f5ed28520602259423c1a8316efeca",
+    "date": "2026-11-21T20:41:34Z",
+    "message": "fix: use fictional clubs and players in store-listing screenshots",
+    "url": null
+  },
+  {
+    "repo": "libero90",
+    "source": "jrm2k6/libero90",
+    "tag": "v0.2.31",
+    "sha": "39af55886aa81a1593ec282d7621fbb08f3096df",
+    "date": "2026-11-21T19:29:53Z",
+    "message": "feat: add a screenshot harness and capture the Chrome Web Store screenshots",
+    "url": null
+  },
+  {
+    "repo": "libero90",
+    "source": "jrm2k6/libero90",
+    "tag": "v0.2.30",
+    "sha": "1553ae684066387fda3c3d0cbfee5c4c50f2fdfb",
+    "date": "2026-11-21T19:07:46Z",
+    "message": "feat: show live status in the folded rail, recognize streamff.pro, use the new brand mark",
+    "url": null
+  },
+  {
+    "repo": "libero90",
+    "source": "jrm2k6/libero90",
     "tag": "v0.2.29",
     "sha": "c0b0a8c3e6842e7fd3687b403658d9acfad12cdf",
     "date": "2026-11-21T02:17:14Z",
