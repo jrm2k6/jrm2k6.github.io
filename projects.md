@@ -6,6 +6,10 @@ custom_css:
   - projects
 ---
 
+#### [Triskell Labs](https://triskell-labs.com/){:target="_blank" rel="noopener"} / fractional engineering practice
+
+Independent fractional software engineering and workflow automation practice helping San Diego small businesses replace repetitive manual work with clean software wired into the tools they already use.
+
 #### [pickypics.cc](https://pickypics.cc){:target="_blank" rel="noopener"} / web application <span class="project-tags"><span class="project-tag project-tag--codex">Codex</span></span>
 
 PickyPics is a meal-photo gallery with shareable links. It is invite-only and makes it easy to curate and share small collections of food photos.
