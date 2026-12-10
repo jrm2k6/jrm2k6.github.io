@@ -10,9 +10,9 @@ custom_css:
 
 Independent fractional software engineering and workflow automation practice helping San Diego small businesses replace repetitive manual work with clean software wired into the tools they already use.
 
-#### [pickypics.cc](https://pickypics.cc){:target="_blank" rel="noopener"} / web application <span class="project-tags"><span class="project-tag project-tag--codex">Codex</span></span>
+#### [Melentur](https://melentur.com/){:target="_blank" rel="noopener"} / desktop & web application
 
-PickyPics is a meal-photo gallery with shareable links. It is invite-only and makes it easy to curate and share small collections of food photos.
+Melentur is a stretch and movement break app for desk workers, featuring quick menu bar access, timers, optional activity-aware reminders, and a privacy-focused illustrated stretch library available at [melentur.com](https://melentur.com/){:target="_blank" rel="noopener"}.
 
 #### iheartreading.co / web application <span class="project-tags"><span class="project-tag">not monetized</span></span>
 
