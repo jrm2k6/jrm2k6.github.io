@@ -7,6 +7,12 @@ title: What an AI saw across 13 years of this blog
 
 ---
 
+### TL;DR
+
+Jeremy acts super chill and keeps telling himself "it doesn't really matter," but he actually cares a *lot* about doing a good job and making things real people use. He likes figuring stuff out on his own, hates big-company nonsense, tells everyone to keep things simple while secretly building overly complicated Lego castles for fun, and jokes about his work being messy before anyone else can criticize it. He starts a ton of projects and drops most of them—except the good ones quietly stick around in his head until, years later, he actually finishes them.
+
+---
+
 If you read thirteen years of someone's personal blog in one sitting, the polished self-image falls away pretty quickly. What is left is much more interesting: the recurring fixations, the contradictions, the mantras they repeat when something stings, and the quiet throughlines they might not even notice themselves.
 
 Here is what shows up when you read Jeremy Dagorn from 2013 to 2026.
