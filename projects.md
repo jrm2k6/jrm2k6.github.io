@@ -6,6 +6,10 @@ custom_css:
   - projects
 ---
 
+#### [Pictobook](https://pictobook.app/){:target="_blank" rel="noopener"} / web application
+
+Pictobook turns family photos into printable US Letter and A4 PDF coloring books, with age-scaled line-art generation (bold outlines for ages 3–6, richer detail for 7–11), custom covers and dedications, and private photo handling.
+
 #### [Triskell Labs](https://triskell-labs.com/){:target="_blank" rel="noopener"} / fractional engineering practice
 
 Independent fractional software engineering and workflow automation practice helping San Diego small businesses replace repetitive manual work with clean software wired into the tools they already use.
