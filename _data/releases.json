@@ -1,5 +1,14 @@
 [
   {
+    "repo": "notchhog",
+    "source": "jrm2k6/NotchHog",
+    "tag": "v1.0.0",
+    "sha": "212156a1addf58331b5ed97a6fa9d01e38c1f2c6",
+    "date": "2026-12-18T20:45:41Z",
+    "message": "Add Developer ID signing, DMG/ZIP packaging, and optional notarization to build script",
+    "url": null
+  },
+  {
     "repo": "libero90",
     "source": "jrm2k6/libero90",
     "tag": "v1.0.0",

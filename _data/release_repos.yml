@@ -18,3 +18,7 @@
 - repo: jrm2k6/melentur-windows
   kind: Windows
   color: "#7c5cbf"
+- repo: jrm2k6/NotchHog
+  name: notchhog
+  kind: macOS
+  color: "#c85a17"
